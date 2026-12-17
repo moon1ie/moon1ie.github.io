@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋峡影院_私人影院点播影厅_沉浸式观影空间</title>
+<meta name="description" content="秋峡影院是主打私人点播影厅与沉浸式观影的品牌影院，提供主题影厅、轻食吧、会员权益与包场服务，让每一次观影都成为私享体验。">
+<meta name="keywords" content="秋峡影院,私人影院,点播影厅,沉浸式观影,影院包场,主题影厅">
+<meta name="author" content="秋峡影院">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.qiuxiayingyuan.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "秋峡影院",
+  "alternateName": "秋峡影院私人点播影厅",
+  "description": "秋峡影院提供私人点播影厅、沉浸式观影空间、主题影厅与包场服务。",
+  "url": "https://www.qiuxiayingyuan.com/",
+  "telephone": "+86-400-886-1888",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "滨江路 88 号秋峡光影中心 3 层",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江",
+    "postalCode": "310000",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 10:00-24:00",
+  "priceRange": "¥¥",
+  "sameAs": ["https://weibo.com/qiuxiayingyuan", "https://www.douban.com/qiuxiayingyuan"]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f3a5f;
+    --brand-2:#2f6f8f;
+    --accent:#c98a3c;
+    --accent-soft:#f2e2c9;
+    --bg:#f4f6f8;
+    --surface:#ffffff;
+    --ink:#1c2530;
+    --ink-2:#4a5768;
+    --line:#dbe2ea;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(31,58,95,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);}
+  h1,h2,h3{line-height:1.35;color:var(--brand);margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,3.4vw,2.6rem);}
+  h2{font-size:clamp(1.3rem,2.4vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+  /* 顶部导航 */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.04em;}
+  .logo-mark{
+    width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+    background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:1rem;font-weight:800;
+  }
+  .logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:.22em;color:var(--ink-2);}
+  .nav-menu{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;}
+  .nav-menu a{
+    display:block;padding:.45rem .72rem;border-radius:9px;color:var(--ink);
+    font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+  }
+  .nav-menu a:hover,.nav-menu a:focus-visible,.nav-menu a.active{background:var(--accent-soft);color:var(--brand);}
+  .nav-cta{
+    background:var(--brand);color:#fff !important;border-radius:10px;padding:.55rem 1.1rem;
+    font-weight:600;transition:background .2s,transform .2s;
+  }
+  .nav-cta:hover,.nav-cta:focus-visible{background:var(--brand-2) !important;transform:translateY(-2px);}
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.5rem .7rem;cursor:pointer;color:var(--brand);font-size:1rem;
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#16283f 0%,#1f3a5f 48%,#2f6f8f 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(201,138,60,.38),transparent 46%),
+               radial-gradient(circle at 8% 88%,rgba(47,111,143,.45),transparent 50%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;
+    gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem;
+  }
+  .hero-badge{
+    display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+    padding:.32rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:.12em;margin-bottom:1rem;
+  }
+  .hero h1{color:#fff;}
+  .hero p{color:rgba(255,255,255,.85);font-size:1.02rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.72rem 1.35rem;
+    font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+    transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+  }
+  .btn-primary{background:var(--accent);color:#23180c;}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#dda057;transform:translateY(-2px);color:#23180c;}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:18px;box-shadow:0 22px 46px rgba(0,0,0,.35);}
+  .hero-figure figcaption{
+    margin-top:.6rem;font-size:.8rem;color:rgba(255,255,255,.7);text-align:right;
+  }
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+  .hero-stats div span{font-size:.8rem;color:rgba(255,255,255,.72);}
+
+  /* 通用段落 */
+  section{padding:3.2rem 0;}
+  .section-head{max-width:760px;margin-bottom:1.8rem;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--accent);
+    font-weight:700;margin-bottom:.5rem;
+  }
+  .section-head p{font-size:.98rem;}
+
+  /* 品牌简介 */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+  .about-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:var(--shadow);
+  }
+  .about-card ul{margin:.4rem 0 0;padding-left:1.1rem;color:var(--ink-2);}
+  .about-card li{margin-bottom:.45rem;}
+  .about-card img{border-radius:11px;}
+  .quote{
+    border-left:4px solid var(--accent);background:#fff;padding:1rem 1.2rem;
+    border-radius:0 11px 11px 0;color:var(--ink-2);font-size:.95rem;
+  }
+
+  /* 影厅卡片 */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 6px 18px rgba(31,58,95,.06);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c4d3e2;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.05rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;}
+  .card-body h3{margin-bottom:.35rem;}
+  .card-body p{font-size:.92rem;margin-bottom:.8rem;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;}
+  .tag{
+    font-size:.75rem;background:#eef3f8;color:var(--brand-2);
+    padding:.2rem .6rem;border-radius:999px;border:1px solid #dde8f1;
+  }
+
+  /* 筛选区 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+    transition:background .2s,color .2s,border-color .2s,transform .2s;
+  }
+  .chip:hover,.chip:focus-visible{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;gap:.5rem;margin-left:auto;}
+  .search-box input{
+    border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;
+    font-size:.9rem;min-width:190px;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+  .empty-note{
+    grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-2);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+  }
+
+  /* 排片表 */
+  .schedule{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  .schedule-row{
+    display:grid;grid-template-columns:96px 1.4fr 1fr 1fr auto;gap:1rem;align-items:center;
+    padding:.95rem 1.25rem;border-bottom:1px solid var(--line);font-size:.92rem;
+  }
+  .schedule-row:last-child{border-bottom:0;}
+  .schedule-row.head{background:#eef3f8;font-weight:700;color:var(--brand);font-size:.85rem;letter-spacing:.05em;}
+  .schedule-row:hover:not(.head){background:#fafbfd;}
+  .time-pill{background:var(--accent-soft);color:#7a4a13;border-radius:8px;padding:.15rem .55rem;font-weight:700;display:inline-block;}
+  .btn-small{
+    border:1px solid var(--brand);background:#fff;color:var(--brand);border-radius:9px;
+    padding:.3rem .85rem;font-size:.82rem;cursor:pointer;transition:background .2s,color .2s;
+  }
+  .btn-small:hover,.btn-small:focus-visible{background:var(--brand);color:#fff;}
+
+  /* 数据与评价 */
+  .stats-band{
+    background:linear-gradient(120deg,#1f3a5f,#2f6f8f);color:#fff;border-radius:var(--radius);
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 1.4rem;text-align:center;
+  }
+  .stats-band strong{display:block;font-size:1.9rem;color:#fff;line-height:1.2;}
+  .stats-band span{font-size:.82rem;color:rgba(255,255,255,.78);}
+  .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:1.8rem;}
+  .review{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.2rem 1rem;position:relative;
+  }
+  .review p{font-size:.92rem;margin-bottom:.9rem;}
+  .review-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-2);}
+  .avatar{
+    width:34px;height:34px;border-radius:50%;background:linear-gradient(140deg,var(--brand-2),var(--brand));
+    color:#fff;display:grid;place-items:center;font-weight:700;font-size:.82rem;flex:none;
+  }
+  .like-row{display:flex;gap:1rem;margin-top:.8rem;padding-top:.7rem;border-top:1px dashed var(--line);}
+  .like-btn{
+    background:none;border:0;cursor:pointer;color:var(--ink-2);font-size:.82rem;
+    display:inline-flex;align-items:center;gap:.3rem;padding:.15rem 0;transition:color .2s;
+  }
+  .like-btn:hover,.like-btn:focus-visible{color:var(--accent);}
+  .like-btn.is-on{color:var(--accent);font-weight:700;}
+
+  /* 常见问题 */
+  .faq{max-width:860px;margin:0 auto;}
+  .faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--brand);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover,.faq-q:focus-visible{background:#f3f7fb;}
+  .faq-q .ind{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+  .faq-q[aria-expanded="true"] .ind{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+  .faq-a p{font-size:.92rem;margin:.2rem 0 1rem;}
+
+  /* 联系方式 */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+  .contact-info dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1rem;font-size:.94rem;margin:0;}
+  .contact-info dt{color:var(--brand);font-weight:700;}
+  .contact-info dd{margin:0;color:var(--ink-2);}
+  .form-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+  .field{margin-bottom:.9rem;}
+  .field label{display:block;font-size:.86rem;font-weight:600;color:var(--brand);margin-bottom:.3rem;}
+  .field input,.field textarea,.field select{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+    font-size:.92rem;font-family:inherit;color:var(--ink);background:#fbfcfe;
+  }
+  .field textarea{min-height:96px;resize:vertical;}
+  .field input:focus,.field textarea:focus,.field select:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+  .form-note{font-size:.82rem;color:var(--ink-2);}
+
+  /* 页脚 */
+  .site-footer{background:#16283f;color:rgba(255,255,255,.78);padding:2.6rem 0 1.4rem;margin-top:1rem;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem;}
+  .site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+  .site-footer a{color:rgba(255,255,255,.78);font-size:.88rem;}
+  .site-footer a:hover,.site-footer a:focus-visible{color:var(--accent);}
+  .site-footer ul{list-style:none;padding:0;margin:0;}
+  .site-footer li{margin-bottom:.45rem;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+    font-size:.8rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:rgba(255,255,255,.6);
+  }
+  .footer-brand p{font-size:.86rem;color:rgba(255,255,255,.66);}
+
+  /* 浮动工具 */
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+    font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(31,58,95,.35);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:90;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover,.to-top:focus-visible{background:var(--accent);color:#23180c;transform:translateY(-3px);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0;}
+    .about-grid{grid-template-columns:1fr;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .review-grid{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:repeat(2,1fr);}
+    .contact-grid{grid-template-columns:1fr;}
+    .stats-band{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    .nav-menu{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;align-items:stretch;background:#fff;
+      border-bottom:1px solid var(--line);padding:.7rem 4vw 1rem;gap:.2rem;
+      box-shadow:0 16px 26px rgba(31,58,95,.12);
+    }
+    .nav-menu.open{display:flex;}
+    .nav-menu a{padding:.7rem .8rem;}
+    .nav-cta{text-align:center;margin-top:.4rem;}
+    .grid-3,.review-grid{grid-template-columns:1fr;}
+    .schedule-row{grid-template-columns:72px 1fr auto;gap:.6rem .8rem;font-size:.88rem;}
+    .schedule-row .col-hide{display:none;}
+    .search-box{width:100%;margin-left:0;}
+    .search-box input{flex:1;min-width:0;}
+    .stats-band{padding:1.6rem 1rem;}
+    .footer-grid{grid-template-columns:1fr;}
+    section{padding:2.4rem 0;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="秋峡影院首页">
+      <span class="logo-mark" aria-hidden="true">秋</span>
+      <span>秋峡影院<small>QIUXIA CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">关于品牌</a></li>
+        <li><a href="#halls">主题影厅</a></li>
+        <li><a href="#schedule">今日排片</a></li>
+        <li><a href="#reviews">观众口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">预约观影</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">私人点播 · 沉浸视听</span>
+        <h1 id="hero-title">秋峡影院：把每一场电影，还给你自己</h1>
+        <p>秋峡影院以私人点播影厅为核心，将可自由选片的放映空间、贴合剧情的声光调校与轻食吧台放在同一屋檐下。你不必迁就固定场次，也不必在散场人潮里匆忙起身，只要带着想看的故事走进影厅，剩下的交给秋峡影院的放映团队。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约主题影厅</a>
+          <a class="btn btn-ghost" href="#halls">查看影厅配置</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18 间</strong><span>独立点播影厅</span></div>
+          <div><strong>2-12 人</strong><span>灵活包场人数</span></div>
+          <div><strong>4K 激光</strong><span>全厅统一画质</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80"
+             alt="秋峡影院点播影厅内的舒适座椅与银幕放映氛围" width="1000" height="667" loading="eager">
+        <figcaption>秋峡影院·江畔旗舰店 3 号沉浸厅实景</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于品牌 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT QIUXIA</span>
+        <h2 id="about-title">一家把选择权交回观众手里的影院</h2>
+        <p>秋峡影院诞生于对传统观影节奏的重新思考。我们保留大银幕的仪式感，却把片单、开场时间与厅内氛围交还给你。从情侣双人到朋友聚会，从亲子动画到经典重映，秋峡影院用可点播的私人影厅，承载那些需要安静分享的时刻。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>从一间试映室到十八间影厅</h3>
+          <p>最早的秋峡影院只有一间四十平方米的试映室，用来测试不同幕布增益与环绕声摆位。观众在试映结束后最常说的一句话是：「能不能自己选片？」这句话后来成了秋峡影院的产品逻辑——影厅不是排片的终点，而是点播的起点。</p>
+          <p>如今的秋峡影院在江畔光影中心设有旗舰店，十八间影厅按人数与氛围分为双人厅、家庭厅、影音厅与典藏厅四类。每间厅都配置 4K 激光放映、独立温控与可调光环境灯，观众可以在片头前十分钟自行调整亮度与音量曲线，找到最适合自己的那一档。</p>
+          <p>秋峡影院同时运营一支小型放映顾问团队，负责片源整理、影厅调校与主题策展。每月更新的「峡光片单」会围绕一个关键词组织片目，例如雨夜、公路、旧唱片，让点播不再只是挑一部电影，而是进入一种被精心编排的观看情绪。</p>
+          <div class="quote">「电影结束之后，灯光慢慢亮起来的那几秒，是秋峡影院最在意的部分。我们把它留得比别处更长一点。」——秋峡影院放映顾问</div>
+        </div>
+        <div class="about-card">
+          <h3>品牌信条</h3>
+          <ul>
+            <li><strong>可点播：</strong>上千部授权片源，按类型、年代、导演自由检索。</li>
+            <li><strong>可调校：</strong>亮度、音量、色温三档手动微调，适配不同影片。</li>
+            <li><strong>可停留：</strong>散场不催促，影厅前后各留十五分钟自由活动时间。</li>
+            <li><strong>可分享：</strong>包场支持自带片单，生日、纪念日可定制片头字幕。</li>
+          </ul>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80"
+               alt="秋峡影院放映室内整齐排列的座椅与柔和环境灯光" width="900" height="600" loading="lazy" style="margin-top:1rem;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主题影厅 -->
+  <section id="halls" aria-labelledby="halls-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SCREENING ROOMS</span>
+        <h2 id="halls-title">秋峡影院主题影厅一览</h2>
+        <p>不同人数、不同心情，对应不同的厅。以下为秋峡影院江畔旗舰店常设影厅类型，可按需筛选或搜索厅名与适用场景。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影厅筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部影厅</button>
+        <button class="chip" type="button" data-filter="双人" aria-pressed="false">双人</button>
+        <button class="chip" type="button" data-filter="家庭" aria-pressed="false">家庭</button>
+        <button class="chip" type="button" data-filter="影音" aria-pressed="false">影音发烧</button>
+        <button class="chip" type="button" data-filter="典藏" aria-pressed="false">典藏重映</button>
+        <div class="search-box">
+          <label class="visually-hidden" for="hallSearch">搜索影厅</label>
+          <input id="hallSearch" type="search" placeholder="搜索厅名或场景，如 雨夜" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="hallGrid">
+        <article class="card" data-tags="双人 情侣 雨夜">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=80"
+               alt="秋峡影院双人点播厅的双人沙发与小型银幕" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>峡光双人厅</h3>
+            <p>两座宽体沙发配可升降边桌，适合两人安静看完一部文艺长片。厅内默认暖光，片尾保留渐亮过程。</p>
+            <div class="tag-row"><span class="tag">双人</span><span class="tag">2 人</span><span class="tag">雨夜推荐</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="双人 点播 独立">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80"
+               alt="秋峡影院独立点播厅内景与柔和射灯" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>微澜点播厅</h3>
+            <p>六座独立单人沙发，间隔宽裕，适合朋友小聚或安静独处。支持开场前自定义片头字幕。</p>
+            <div class="tag-row"><span class="tag">点播</span><span class="tag">2-6 人</span><span class="tag">独立沙发</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭 亲子 动画">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80"
+               alt="秋峡影院家庭影厅的连排座椅与宽敞走道" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>橙屿家庭厅</h3>
+            <p>八座连排加两张可移动小凳，走道留白充足，方便孩子中途活动。动画片单单独整理。</p>
+            <div class="tag-row"><span class="tag">家庭</span><span class="tag">4-10 人</span><span class="tag">亲子友好</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="影音 发烧 环绕声">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80"
+               alt="秋峡影院影音厅内的环绕声音箱与暗色墙面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>深巷影音厅</h3>
+            <p>为声音细节准备的厅。支持观众在映前试听三段样片，确认低频与环绕声摆位后再开场。</p>
+            <div class="tag-row"><span class="tag">影音</span><span class="tag">2-6 人</span><span class="tag">环绕声调校</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="典藏 重映 老电影">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80"
+               alt="秋峡影院典藏厅的胶片主题墙面与复古放映氛围" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>旧映典藏厅</h3>
+            <p>墙面陈列老海报与放映机模型，片单以经典重映与修复版为主，适合慢慢看的夜晚。</p>
+            <div class="tag-row"><span class="tag">典藏</span><span class="tag">2-8 人</span><span class="tag">经典重映</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭 包场 聚会">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80"
+               alt="秋峡影院包场厅内的聚会座椅与宽幅银幕" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>江塬包场厅</h3>
+            <p>十二座可自由组合，支持生日、求婚、团建等定制片头与中场休息，吧台可同步送餐。</p>
+            <div class="tag-row"><span class="tag">家庭</span><span class="tag">6-12 人</span><span class="tag">包场定制</span></div>
+          </div>
+        </article>
+
+        <p class="empty-note" id="hallEmpty" hidden>没有匹配的影厅，试试「双人」「家庭」「雨夜」等关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 今日排片 -->
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">TODAY'S LIST</span>
+        <h2 id="schedule-title">秋峡影院今日点播推荐</h2>
+        <p>点播影厅没有固定场次，以下为放映顾问根据时段与厅型整理的推荐组合，预约时可直接引用编号。</p>
+      </div>
+      <div class="schedule" role="table" aria-label="秋峡影院今日点播推荐表">
+        <div class="schedule-row head" role="row">
+          <span role="columnheader">时段</span>
+          <span role="columnheader">推荐片目</span>
+          <span role="columnheader" class="col-hide">适配影厅</span>
+          <span role="columnheader" class="col-hide">建议人数</span>
+          <span role="columnheader">操作</span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span role="cell"><span class="time-pill">14:00</span></span>
+          <span role="cell">午后动画专场 · 亲子片单</span>
+          <span role="cell" class="col-hide">橙屿家庭厅</span>
+          <span role="cell" class="col-hide">4-8 人</span>
+          <span role="cell"><button class="btn-small reserve" type="button" data-name="午后动画专场">预约</button></span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span role="cell"><span class="time-pill">16:30</span></span>
+          <span role="cell">公路与长镜头 · 峡光片单</span>
+          <span role="cell" class="col-hide">微澜点播厅</span>
+          <span role="cell" class="col-hide">2-4 人</span>
+          <span role="cell"><button class="btn-small reserve" type="button" data-name="公路与长镜头">预约</button></span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span role="cell"><span class="time-pill">19:00</span></span>
+          <span role="cell">雨夜双人场 · 文艺长片</span>
+          <span role="cell" class="col-hide">峡光双人厅</span>
+          <span role="cell" class="col-hide">2 人</span>
+          <span role="cell"><button class="btn-small reserve" type="button" data-name="雨夜双人场">预约</button></span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span role="cell"><span class="time-pill">21:00</span></span>
+          <span role="cell">低频之夜 · 声音细节试听场</span>
+          <span role="cell" class="col-hide">深巷影音厅</span>
+          <span role="cell" class="col-hide">2-6 人</span>
+          <span role="cell"><button class="btn-small reserve" type="button" data-name="低频之夜">预约</button></span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span role="cell"><span class="time-pill">23:00</span></span>
+          <span role="cell">旧映重放 · 经典修复版</span>
+          <span role="cell" class="col-hide">旧映典藏厅</span>
+          <span role="cell" class="col-hide">2-8 人</span>
+          <span role="cell"><button class="btn-small reserve" type="button" data-name="旧映重放">预约</button></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据与口碑 -->
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">VOICES</span>
+        <h2 id="reviews-title">观众在秋峡影院留下的评价</h2>
+        <p>我们把观众散场后在留言卡上写下的句子整理出来，作为秋峡影院影厅调校与片单更新的依据。</p>
+      </div>
+
+      <div class="stats-band" aria-label="秋峡影院运营数据">
+        <div><strong>1,200+</strong><span>授权点播片源</span></div>
+        <div><strong>18</strong><span>独立影厅数量</span></div>
+        <div><strong>96%</strong><span>观众愿意再来</span></div>
+        <div><strong>4.8</strong><span>综合评分（5 分制）</span></div>
+      </div>
+
+      <div class="review-grid">
+        <article class="review">
+          <p>「第一次在秋峡影院自己选片，选了部很老的公路电影。放映前工作人员问我要不要调低一点音量，说这部片对白很轻。这种细节让人放心。」</p>
+          <div class="review-meta"><span class="avatar" aria-hidden="true">林</span><span>林女士 · 峡光双人厅</span></div>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 有用 <b class="count">42</b></button>
+          </div>
+        </article>
+        <article class="review">
+          <p>「带孩子来橙屿家庭厅看动画，走道宽，孩子中途出去也不打扰别人。片单里有专门的亲子分区，省去我一部部翻。」</p>
+          <div class="review-meta"><span class="avatar" aria-hidden="true">周</span><span>周先生 · 橙屿家庭厅</span></div>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 有用 <b class="count">31</b></button>
+          </div>
+        </article>
+        <article class="review">
+          <p>「深巷影音厅的低频确实不一样。映前试听三段样片这个设计很有意思，我第一次知道原来同一部片在不同摆位下差别这么大。」</p>
+          <div class="review-meta"><span class="avatar" aria-hidden="true">陈</span><span>陈先生 · 深巷影音厅</span></div>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 有用 <b class="count">57</b></button>
+          </div>
+        </article>
+        <article class="review">
+          <p>「在江塬包场厅给朋友过生日，秋峡影院帮忙做了片头字幕，灯光暗下来的那一刻大家都有点惊喜。散场后吧台还送了热饮。」</p>
+          <div class="review-meta"><span class="avatar" aria-hidden="true">吴</span><span>吴女士 · 江塬包场厅</span></div>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 有用 <b class="count">68</b></button>
+          </div>
+        </article>
+        <article class="review">
+          <p>「旧映典藏厅墙上的老海报我很喜欢，映前在走廊里看了很久。片单里的修复版比我家里收藏的版本清晰得多。」</p>
+          <div class="review-meta"><span class="avatar" aria-hidden="true">许</span><span>许先生 · 旧映典藏厅</span></div>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 有用 <b class="count">24</b></button>
+          </div>
+        </article>
+        <article class="review">
+          <p>「微澜点播厅一个人去看也不尴尬，六座厅只坐我一个人，工作人员照样把环境灯调到舒服的亮度。这种自在很难得。」</p>
+          <div class="review-meta"><span class="avatar" aria-hidden="true">黄</span><span>黄女士 · 微澜点播厅</span></div>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 有用 <b class="count">49</b></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于秋峡影院的常见问题</h2>
+        <p>第一次来秋峡影院，最常被问到的几件事，整理在这里。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">秋峡影院的点播是怎么操作的？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>到店后可在影厅平板上按类型、年代或导演检索片源，也可提前在小程序里把片目加入片单。开场前放映顾问会确认版本与时长，并协助调校亮度与音量。若临时换片，开场后十五分钟内仍可调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">包场可以自带片单吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。江塬包场厅与旧映典藏厅支持自带片单，需提前至少一天提交片目以便核验授权与测试格式。若片源需要特殊编码，秋峡影院会安排一次映前试放，避免现场出现兼容问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影厅内可以点餐吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>轻食吧台提供简餐、爆米花与热饮，可在开场前送达影厅边桌。为避免气味影响观影，热食类仅在包场厅开放，家庭厅提供儿童友好的常温点心。所有餐品均可提前在预约时一并下单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童可以进入点播影厅吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>橙屿家庭厅与江塬包场厅欢迎儿童入场，建议六岁以上并在家长陪同下观看。峡光双人厅与深巷影音厅以安静观影为主，不建议携带婴幼儿。片单中标注了适合年龄，预约时可请工作人员协助筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何取消或改期预约？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>开场前四小时可免费改期一次，开场前两小时取消将收取厅位保留费。包场定制因涉及片头制作，改期请提前一天联系。所有变更可通过预约短信中的链接自助完成，也可致电秋峡影院前台。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系与预约 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">RESERVATION</span>
+        <h2 id="contact-title">预约一间属于你的秋峡影厅</h2>
+        <p>填写下方信息，放映顾问会在两小时内与你确认厅型、时段与片目。也可以直接到店，在吧台旁的选片区慢慢挑。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>到店信息</h3>
+          <dl>
+            <dt>门店地址</dt><dd>滨江路 88 号秋峡光影中心 3 层</dd>
+            <dt>营业时间</dt><dd>每日 10:00 - 24:00（23:00 后入场请提前电话确认）</dd>
+            <dt>预约电话</dt><dd>400-886-1888</dd>
+            <dt>交通提示</dt><dd>地铁 4 号线江畔站 B 口步行 6 分钟，商场地下车库凭观影小票免停三小时</dd>
+            <dt>团体包场</dt><dd>十二人以上包场请提前两日沟通片单与布置需求</dd>
+          </dl>
+          <h3 style="margin-top:1.4rem;">本月影讯</h3>
+          <p>十二月「峡光片单」以「冬日慢行」为主题，收录雪景长镜头、城市夜行与旧片修复三类片目。每周四晚八点，深巷影音厅开放声音细节试听，可现场报名。旧映典藏厅本月新增五部修复版，映前提供十分钟版本说明。</p>
+        </div>
+        <form class="form-card" id="reserveForm" novalidate>
+          <h3>在线预约</h3>
+          <div class="field">
+            <label for="fName">称呼</label>
+            <input id="fName" name="name" type="text" placeholder="例如：林女士" required>
+          </div>
+          <div class="field">
+            <label for="fPhone">联系电话</label>
+            <input id="fPhone" name="phone" type="tel" placeholder="用于确认预约" required>
+          </div>
+          <div class="field">
+            <label for="fHall">意向影厅</label>
+            <select id="fHall" name="hall">
+              <option>峡光双人厅</option>
+              <option>微澜点播厅</option>
+              <option>橙屿家庭厅</option>
+              <option>深巷影音厅</option>
+              <option>旧映典藏厅</option>
+              <option>江塬包场厅</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fNote">想看什么或特殊需求</label>
+            <textarea id="fNote" name="note" placeholder="例如：想找一部雨夜题材的老片，两人观影"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;">提交预约</button>
+          <p class="form-note" style="margin-top:.7rem;">提交仅为意向登记，最终以电话确认为准。秋峡影院不会将你的联系方式用于其他用途。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>秋峡影院</h3>
+        <p>私人点播影厅与沉浸式观影空间。把片单、时间与氛围交还观众，让每一场电影都成为私享的片刻。</p>
+      </div>
+      <div>
+        <h3>影厅</h3>
+        <ul>
+          <li><a href="#halls">峡光双人厅</a></li>
+          <li><a href="#halls">橙屿家庭厅</a></li>
+          <li><a href="#halls">深巷影音厅</a></li>
+          <li><a href="#halls">旧映典藏厅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#schedule">今日点播推荐</a></li>
+          <li><a href="#reviews">观众口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">包场预约</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>滨江路 88 号秋峡光影中心 3 层</li>
+          <li>400-886-1888</li>
+          <li>每日 10:00 - 24:00</li>
+          <li><a href="#contact">在线预约</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 秋峡影院 版权所有</span>
+      <span>私人点播 · 主题影厅 · 沉浸观影</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var navMenu = document.getElementById("navMenu");
+  if(navToggle && navMenu){
+    navToggle.addEventListener("click", function(){
+      var open = navMenu.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.textContent = open ? "关闭 ✕" : "菜单 ☰";
+    });
+    navMenu.addEventListener("click", function(e){
+      if(e.target.tagName === "A" && window.innerWidth <= 768){
+        navMenu.classList.remove("open");
+        navToggle.setAttribute("aria-expanded","false");
+        navToggle.textContent = "菜单 ☰";
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 影厅筛选 + 搜索 */
+  var chips = document.querySelectorAll(".chip[data-filter]");
+  var cards = document.querySelectorAll("#hallGrid .card");
+  var searchInput = document.getElementById("hallSearch");
+  var emptyNote = document.getElementById("hallEmpty");
+  var activeFilter = "all";
+
+  function applyHallFilter(){
+    var kw = (searchInput ? searchInput.value : "").trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute("data-tags") || "").toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (activeFilter === "all") || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var matchKw = kw === "" || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    if(emptyNote) emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      activeFilter = chip.getAttribute("data-filter") || "all";
+      applyHallFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener("input", applyHallFilter);
+  }
+
+  /* 点赞 */
+  var likeBtns = document.querySelectorAll(".like-btn");
+  likeBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.getAttribute("aria-pressed") === "true";
+      var countEl = btn.querySelector(".count");
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(on){
+        btn.setAttribute("aria-pressed","false");
+        btn.classList.remove("is-on");
+        countEl.textContent = Math.max(0, n - 1);
+      }else{
+        btn.setAttribute("aria-pressed","true");
+        btn.classList.add("is-on");
+        countEl.textContent = n + 1;
+        showToast("已标记为有用，感谢反馈");
+      }
+    });
+  });
+
+  /* 预约按钮 */
+  var reserveBtns = document.querySelectorAll(".reserve");
+  reserveBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var name = btn.getAttribute("data-name") || "该场次";
+      var hallSelect = document.getElementById("fHall");
+      var contact = document.getElementById("contact");
+      if(contact) contact.scrollIntoView({behavior:"smooth", block:"start"});
+      showToast("已将「" + name + "」加入预约意向，请填写联系方式");
+      if(hallSelect) hallSelect.focus({preventScroll:true});
+    });
+  });
+
+  /* FAQ 折叠 */
+  var faqQs = document.querySelectorAll(".faq-q");
+  faqQs.forEach(function(q){
+    q.addEventListener("click", function(){
+      var expanded = q.getAttribute("aria-expanded") === "true";
+      var panel = q.nextElementSibling;
+      faqQs.forEach(function(other){
+        if(other !== q){
+          other.setAttribute("aria-expanded","false");
+          if(other.nextElementSibling) other.nextElementSibling.style.maxHeight = "0px";
+        }
+      });
+      if(expanded){
+        q.setAttribute("aria-expanded","false");
+        if(panel) panel.style.maxHeight = "0px";
+      }else{
+        q.setAttribute("aria-expanded","true");
+        if(panel) panel.style.maxHeight = panel.scrollHeight + 40 + "px";
+      }
+    });
+  });
+
+  /* 预约表单 */
+  var form = document.getElementById("reserveForm");
+  if(form){
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      var name = document.getElementById("fName");
+      var phone = document.getElementById("fPhone");
+      if(!name.value.trim() || !phone.value.trim()){
+        showToast("请填写称呼与联系电话");
+        (!name.value.trim() ? name : phone).focus();
+        return;
+      }
+      showToast("预约意向已提交，放映顾问将尽快与你联系");
+      form.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){
+      toTop.classList.add("show");
+    }else{
+      toTop.classList.remove("show");
+    }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener("click", function(){
+      window.scrollTo({top:0, behavior:"smooth"});
+    });
+  }
+
+  /* 导航高亮 */
+  var sections = ["about","halls","schedule","reviews","faq","contact"];
+  var navLinks = document.querySelectorAll("#navMenu a[href^='#']");
+  window.addEventListener("scroll", function(){
+    var pos = window.scrollY + 120;
+    var current = "";
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(link){
+      link.classList.toggle("active", link.getAttribute("href") === "#" + current);
+    });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+</html>
